@@ -1,6 +1,12 @@
 {
     "GlobalConfiguration": {
         "BaseUrl": "https://impdecisions.com",
-        "DownstreamHttpVersion": "1.0"
+        "DownstreamHttpVersion": "1.0",
+        "QoSOptions": {
+            "RouteKeys": [],
+            "BreakDuration": 1500,
+            "Timeout ": 1500,
+            "MinimumThroughput": 3
+        }
     }
 }

@@ -10,6 +10,7 @@ using Microsoft.Extensions.Hosting;
 using Newtonsoft.Json.Serialization;
 using Ocelot.DependencyInjection;
 using Ocelot.Middleware;
+using Ocelot.Provider.Polly;
 
 namespace H2020.IPMDecisions.APG.API
 {
@@ -48,7 +49,7 @@ namespace H2020.IPMDecisions.APG.API
                      new CamelCasePropertyNamesContractResolver();
                  });
 
-            services.AddOcelot();
+            services.AddOcelot().AddPolly();
             services.ConfigureJwtAuthentication(Configuration);
             services.ConfigureAuthorization(Configuration);
 
